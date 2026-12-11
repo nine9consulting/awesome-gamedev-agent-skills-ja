@@ -1,0 +1,79 @@
+ai-behavior-trees-utility-ai	ビヘイビアツリーとユーティリティAI	ブラックボード、リアクティブな複合ノード、デコレーター、応答曲線を使った NPC の行動選択。
+audio-design	ゲーム音響設計	音声バスとデシベルによる音量調整、会話に合わせたダッキング、状況に応じた BGM・効果音の切り替え。
+camera-systems	ゲームカメラ	デッドゾーンや先読み付きの2D追従、三人称の周回カメラ、一人称視点、画面分割。
+create-game-assets	ゲーム素材の制作	スタイルガイドを基にスプライト、ドット絵、タイルセット、アイコン、テクスチャを制作・調達し、品質とライセンスを確認。
+dialogue-systems	会話システム	Ink、Yarn Spinner、または JSON グラフで、選択肢、分岐条件、変数、翻訳 ID を管理。
+game-ai	ゲームAIの設計	FSM、ビヘイビアツリー、ユーティリティAI、GOAP の選び方と、知覚・ステアリング・A* 経路探索の実装。
+game-feel	操作感と手応え	画面揺れ、ヒットストップ、イージング、伸縮、ノックバックを組み合わせて操作や衝突の手応えを調整。
+game-ui-ux	ゲームの UI・UX	HUD とメニューの配置、画面スケール、セーフエリア、ゲームパッドのフォーカス、イベント駆動の表示、アクセシビリティ。
+input-systems	入力システムの設計	アクション名による入力の抽象化、スティックのデッドゾーン、入力バッファ、競合を検出するキー割り当て。
+level-design	レベルデザイン	実際のプレイヤー操作から寸法を測り、鍵や能力による進行条件、詰みの検出、ステージの緩急を設計。
+performance-optimization	パフォーマンス最適化	CPU と GPU のどちらがボトルネックかを計測し、描画呼び出し、オブジェクト再利用、GC による負荷を改善。
+physics-tuning	物理挙動の調整	固定タイムステップと補間、すり抜けを防ぐ CCD、減衰、ソルバー反復、衝突レイヤーの調整。
+procedural-gen	プロシージャル生成	シード付き RNG、ダンジョン生成、Wave Function Collapse、ノイズ地形、ドロップテーブル。
+save-systems	セーブシステム	保存対象、スロット、自動保存、アトミックな書き込み、形式変更に備えたバージョン管理。
+shader-programming	シェーダープログラミング	GLSL と HLSL でディゾルブ、アウトライン、フレネルによるリム、ポストエフェクトを実装。
+ebitengine-game	Ebitengine での2Dゲーム開発	Go で入力、ゲームループ、ドット絵の拡大、テキスト、音声を実装し、デスクトップ・WASM・モバイル向けにビルド。
+card-game	カードゲーム	カード効果をデータとして記述し、共通の処理系でゾーン、トリガースタック、シード付きシャッフルを扱う。
+fps-shooter	FPS	ヒットスキャンと弾体、キルタイム、距離減衰、反動、ADS 感度、ラグ補償付きの命中判定をゲーム内で設計。
+platformer	プラットフォーマー	コヨーテタイム、入力バッファ、可変ジャンプ高、落下重力、壁ジャンプ、ギミック、チェックポイント。
+puzzle	パズル	マッチ3の連鎖、倉庫番の押し操作、唯一解が必要な盤面、正確なアンドゥ、ソルバーによる検証。
+roguelike	ローグライク	ラン構成、パーマデス、ランをまたぐ進行、デイリーラン、手番順、対称な視界を設計。
+rpg	RPG	ステータスの補正順序、経験値曲線、ダメージ式、アイテムと装備枠、レアリティ、クエスト。
+survival-crafting	サバイバルクラフト	採集、レシピと技術ツリー、所持重量、腐敗、空腹、温度、拠点建設を組み合わせたループ。
+tower-defense	タワーディフェンス	レーンや迷路の経路、ウェーブの緩急、標的優先順位、装甲・飛行への対策、資金の循環を設計。
+visual-novel	ビジュアルノベル	Ren’Py などで分岐とエンディング、任意地点のセーブ、バックログ、既読スキップ、文字送りを実装。
+godot-2d-movement	Godot の2D移動	CharacterBody2D で走行・ジャンプ・見下ろし8方向移動を実装し、坂や一方通行の足場と着地を検証。
+godot-3d-essentials	Godot の3Dシーン基礎	Camera3D、照明、WorldEnvironment、StandardMaterial3D、GridMap、ローカルとグローバルの座標変換。
+godot-animation	Godot のアニメーション	AnimationPlayer、AnimationTree のステートマシン、AnimatedSprite2D、create_tween() と状態遷移のテスト。
+godot-audio	Godot の音声	2D・3D の再生、音声バス、AudioServer、同時発音、ループ素材のインポート、拍と再生位置の同期。
+godot-csharp	Godot の C#・.NET	partial クラスとライフサイクル、[Export]、[Signal]、C# イベント、.csproj、GDScript との相互呼び出し。
+godot-export	Godot のエクスポートとビルド	テンプレート、export_presets.cfg、コマンドラインによる出力、Web の COOP・COEP、デスクトップ・Android 向けビルド。
+godot-gdscript	Godot の GDScript	静的型付け、@export と @onready、await とコルーチン、Godot 3.x からの移植。
+godot-gdscript-headless-testing	GDScript のヘッドレステスト	godot --headless と SceneTree ベースのテストランナーで検証し、失敗時の終了コードを CI に伝える。
+godot-multiplayer	Godot のマルチプレイヤー	ENet でのホスト・参加、@rpc と rpc_id()、オブジェクトの生成と同期、ヘッドレスでの2インスタンステスト。
+godot-nodes-scenes	Godot のノードとシーン	再利用可能な .tscn、instantiate()、オートロード、シーンツリーの構造、res:// パスと UID の検査。
+godot-physics	Godot の物理	2D・3D のボディと Area、衝突レイヤーとマスク、被弾判定、RayCast、空間クエリ、Jolt。
+godot-resources	Godot の Resource	カスタム Resource、class_name と @export、.tres、参照の共有と duplicate_deep()、UID、スレッド読み込み。
+godot-shaders	Godot のシェーダー	canvas_item、spatial、パーティクル、組み込み変数、ShaderMaterial、ヘッドレスでのコンパイル確認。
+godot-signals-groups	Godot のシグナルとグループ	型付きシグナル、Callable の connect()、ワンショット・遅延接続、イベントバス、call_group。
+godot-tilemap	Godot の TileMap	TileMapLayer と TileSet、アトラス、データレイヤー、地形の自動接続、実行時の set_cell と local_to_map。
+godot-ui-control	Godot の UI・Control ノード	アンカー、Container、Theme・StyleBox、フォーカス移動、画面伸縮、ヘッドレスでのレイアウト確認。
+bevy-ecs	Bevy の ECS	Rust でコンポーネント、Query、Commands、スケジュール、States、オブザーバー、ヘッドレステストを扱う。
+defold-core	Defold の基礎	Lua のゲームオブジェクトとコレクション、入力フォーカス、msg.post、ファクトリー、Bob CLI でのビルド。
+love2d-core	LÖVE の基礎	main.lua のコールバック、conf.lua、固定ステップ、ドット絵の拡大、love.filesystem による保存。
+pygame-core	pygame-ce の基礎	Python のイベント・更新・描画ループ、デルタ時間、Surface と Rect、Sprite グループ、ヘッドレステスト。
+roblox-characters	Roblox のキャラクター	CharacterAdded、Humanoid と HumanoidRootPart、R6・R15・カスタムリグ、リスポーンと Tool。
+roblox-datastores	Roblox の DataStore	参加時の読込、退出時と BindToClose での保存、UpdateAsync と SetAsync、セッションロック、ランキング。
+roblox-luau	Roblox の Luau	サービスと Instance、Script・LocalScript・ModuleScript の役割、task ライブラリ、型と静的検査。
+roblox-networking	Roblox のネットワーク	RemoteEvent と RemoteFunction、サーバー主導の判定、頻度制限、命中検証、レプリケーション。
+roblox-physics	Roblox の物理	アセンブリ、拘束、衝突グループ、Raycast・Shapecast、ネットワークオーナーシップ。
+roblox-simulator-economy	Roblox のシミュレーター経済設計	アップグレード価格、毎秒収益、転生の間隔、大きな数値の表示、抽選確率を Luau で扱う。
+roblox-studio-workflow	Roblox Studio の作業手順	既存の Place や Rojo プロジェクトの編集元を見極め、適切なテストモードや Studio MCP で変更を検証。
+roblox-ui	Roblox の UI	ScreenGui と PlayerGui、ResetOnSpawn、UDim2、UIListLayout の Flex、セーフエリア、パッドとタッチ操作。
+unity-animation	Unity のアニメーション	Animator の状態と遷移、ブレンドツリー、Avatar Mask、ルートモーション、ヒューマノイド IK。
+unity-build-pipeline	Unity のビルドパイプライン	Build Profiles、IL2CPP と Mono、link.xml、BuildPlayer、Addressables、CI のヘッドレスビルド。
+unity-build-size	Unity のビルド容量	Build Report で容量を分析し、テクスチャ、glTFast モデル、PCM 音声、プラットフォーム設定を見直す。
+unity-csharp-scripting	Unity の C# スクリプト	MonoBehaviour のライフサイクル、シリアライズ、.meta と GUID の管理、コマンドラインテスト。
+unity-input-system	Unity の Input System	.inputactions、アクションマップ、PlayerInput、デバイスをまとめるコントロールスキーム。
+unity-navmesh	Unity の NavMesh	AI Navigation による NavMeshSurface のベイク、NavMeshAgent、NavMeshLink、実行時の再ベイク。
+unity-physics	Unity の物理	Rigidbody・Rigidbody2D、力と linearVelocity、衝突レイヤーマトリックス、レイキャスト。
+unity-scriptableobjects	Unity の ScriptableObject 設計	CreateAssetMenu、構成データ、共有変数、イベントチャンネル、コードからの .asset 作成。
+unity-tilemap-2d	Unity の2Dタイルマップ	Tile Palette、Tilemap Collider 2D と Composite Collider、Rule Tile、実行時の SetTile。
+unreal-behavior-trees	Unreal の Behavior Trees・EQS・StateTree	Blackboard、Observer Aborts、C++ の BTTask、AIController でのビヘイビアツリー実行。
+unreal-blueprints	Unreal の Blueprints	Blueprint Class と Level Blueprint、Event Graph、キャスト、インターフェース、Event Dispatcher。
+unreal-cpp-gameplay	Unreal の C++ ゲームプレイ実装	UCLASS・UPROPERTY、Gameplay Framework、GC を考慮したポインター、Build.cs、コマンドラインビルド。
+unreal-enhanced-input	Unreal の Enhanced Input	Input Action、Mapping Context、ETriggerEvent のバインド、操作キーの再割り当て。
+unreal-niagara	Unreal の Niagara VFX	システム、エミッター、User パラメーター、C++・Blueprints からの生成、境界と CPU・GPU シミュレーション。
+unreal-packaging	Unreal のパッケージ化とクック	Shipping ビルド、クック、pak・IoStore、RunUAT BuildCookRun、出力ログの読み方。
+phaser-arcade-physics	Phaser の Arcade Physics	ボディ、速度、重力、コライダーとオーバーラップ、グループ、弾オブジェクトのプール。
+phaser-core	Phaser の基礎	Game の設定、Scene のライフサイクル、アセットの読み込み、シーン遷移、Phaser 3 から4への移行。
+pixijs-rendering	PixiJS のゲーム描画	非同期初期化、Assets、Container と Sprite、ポインターによるドラッグ、v7 から v8 への移行。
+threejs-gltf-loading	three.js の glTF 読み込み	GLTFLoader、DRACO・Meshopt・KTX2、AnimationMixer のクロスフェード、SkeletonUtils。
+threejs-materials-lighting	three.js のマテリアルと照明	標準・物理・非ライティングのマテリアル、ライト、影、HDR 環境光、トーンマッピング。
+threejs-scene-setup	three.js のシーン構築	インポートマップ、Scene、PerspectiveCamera、WebGLRenderer、Timer、OrbitControls、WebGPURenderer。
+game-docs	ゲーム開発ドキュメント	1ページの GDD、機能一覧、短い機能仕様をまとめ、リンクと実装状況を検査。
+game-jam	ゲームジャム	ルールと締め切りを確認し、実装範囲と削る機能を決め、提出前にビルドを検証。
+itch-publish	itch.io への公開	butler push、配信チャンネルのプラットフォーム設定、HTML5 ビルド、--userversion、CI からの転送。
+prototype-fast	短時間のプロトタイプ制作	検証する問いを絞り、仮素材で操作できる試作を作り、デバッグ HUD とプレイテストで続行を判断。
+steam-publish	Steam への公開	Steamworks と SteamPipe、デポ、app_build の .vdf、steamcmd、ベータブランチ、SetLive、ストア審査。

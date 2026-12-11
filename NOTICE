@@ -1,0 +1,23 @@
+awesome-gamedev-agent-skills
+Copyright 2026 Abhishek Barali and the awesome-gamedev-agent-skills contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+All skills in this repository are original works. They were authored from primary
+documentation (engine and framework docs, language references, and platform
+specifications). Third-party sources and other skill collections were studied for
+general patterns only; no text or code was copied from them.
+
+Game engine, framework, and platform names referenced in this repository
+(including but not limited to Godot, Unity, Unreal Engine, Phaser, PixiJS,
+three.js, Babylon.js, Bevy, GameMaker, LÖVE, and MonoGame) are trademarks of
+their respective owners and are used for identification and descriptive purposes
+only. Their use does not imply any affiliation with or endorsement by those owners.
+
+Japanese adaptation maintained in nine9consulting/awesome-gamedev-agent-skills-ja.
+Upstream snapshot: 38c4a0267b7fc7e454a53186992ba30d209f04ac.
+Changes include Japanese documentation and interface text, locale-aware discovery,
+display and navigation changes, new documentation pages, and original CampanellaHuB guides.
+This is an unofficial adaptation. No affiliation or endorsement is implied.
+Vendored Geist, Geist Mono and Instrument Serif fonts retain their original
+SIL Open Font License notices in scripts/site/fonts/.
