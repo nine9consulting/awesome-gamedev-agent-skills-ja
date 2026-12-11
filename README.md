@@ -4,6 +4,8 @@
 
 翻訳元は 2026-12-07 の上流 main [38c4a0267b7fc7e454a53186992ba30d209f04ac](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/commit/38c4a0267b7fc7e454a53186992ba30d209f04ac) です。各翻訳ページの「原文」から対応する上流文書に移動できます。
 
+[GitHub Pages で日本語版を開く](https://nine9consulting.github.io/awesome-gamedev-agent-skills-ja/)
+
 ## ローカルで閲覧
 
 Python 3.12 で動作確認しています。サイトのビルドと閲覧に Python の追加パッケージ、Node.js、API キーは不要です。
@@ -57,4 +59,4 @@ npx skills add gamedev-skills/awesome-gamedev-agent-skills
 
 上流の [Apache License 2.0](LICENSE) と著作権表示を [NOTICE](NOTICE) に同梱しています。原著者は Abhishek Barali と上流のコントリビューターです。上流の配布する背景画像と CSS・JavaScript を使用しています。同梱フォントのライセンスは **scripts/site/fonts/** を参照してください。エンジン・製品名は識別のために使用しています。
 
-サイトは静的ファイルのみで動作します。GitHub Actions の Pages デプロイ設定は含めず、GitHub の Private リポジトリとローカル閲覧で運用します。
+サイトは静的ファイルのみで動作します。公開サイトは `main` への Push 後に GitHub Actions がビルド・検証し、GitHub Pages にデプロイします。実行結果は [Deploy GitHub Pages](https://github.com/nine9consulting/awesome-gamedev-agent-skills-ja/actions/workflows/pages.yml) で確認できます。
